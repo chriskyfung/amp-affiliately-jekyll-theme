@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- markdownlint-disable MD024 -->
 
+## [3.7.3] - 2026-12-03
+
+### Dependencies
+- Bumped `addressable` from 2.9.1 to 2.10.0
+- Bumped `glob` from 14.0.4 to 14.0.7
+- Bumped `source-map-js` from 1.2.1 to 1.2.2
+- Bumped `csv` from 3.3.6 to 3.3.7
+
+### Development Dependencies
+- **CSS tooling**:
+  - Bumped `postcss` from 8.5.32 to 8.5.33
+  - Bumped `autoprefixer` from 10.5.6 to 10.6.1
+  - Bumped `cssnano` from 8.0.10 to 9.0.1
+- **Build and tooling**:
+  - Bumped `sass` from 1.107.1 to 1.108.2
+  - Bumped `yargs` from 18.1.0 to 18.2.0
+  - Bumped `shell-quote` from 1.10.0 to 1.12.0
+
+### Chore
+- Upgraded Ruby to 4.0.1
+
 ## [3.7.2] - 2026-09-05
 
 ### Changed
